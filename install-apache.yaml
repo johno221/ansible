@@ -1,0 +1,15 @@
+---
+- hosts: all
+  become: true
+  tasks:
+
+    # - name: Update apt cache
+    #   apt:
+    #     update_cache: true
+    #     cache_valid_time: 3600
+
+    - name: Install apache
+      apt:
+        name: apache2
+        state: present
+        update_cache: true
